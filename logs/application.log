@@ -1,0 +1,62 @@
+2026-05-27T18:32:20.775+07:00  INFO 23868 --- [BtthSS13] [main] o.example.btthss13.BtthSs13Application   : Starting BtthSs13Application using Java 17.0.18 with PID 23868 (E:\Code\Java_Service\SS13\BtthSS13\build\classes\java\main started by Admin in E:\Code\Java_Service\SS13\BtthSS13)
+2026-05-27T18:32:20.777+07:00  INFO 23868 --- [BtthSS13] [main] o.example.btthss13.BtthSs13Application   : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:32:21.663+07:00  INFO 23868 --- [BtthSS13] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:32:21.663+07:00  INFO 23868 --- [BtthSS13] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-05-27T18:32:21.697+07:00  INFO 23868 --- [BtthSS13] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T18:32:21.815+07:00  INFO 23868 --- [BtthSS13] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:32:21.851+07:00  INFO 23868 --- [BtthSS13] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-05-27T18:32:21.876+07:00  INFO 23868 --- [BtthSS13] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T18:32:22.049+07:00  INFO 23868 --- [BtthSS13] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:32:22.286+07:00  INFO 23868 --- [BtthSS13] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@f10d055
+2026-05-27T18:32:22.288+07:00  INFO 23868 --- [BtthSS13] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:32:22.321+07:00  WARN 23868 --- [BtthSS13] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:32:22.826+07:00  INFO 23868 --- [BtthSS13] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:32:23.211+07:00  WARN 23868 --- [BtthSS13] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:32:23.604+07:00  INFO 23868 --- [BtthSS13] [main] o.example.btthss13.BtthSs13Application   : Started BtthSs13Application in 3.08 seconds (process running for 3.414)
+2026-05-27T18:36:15.435+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T18:36:15.490+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.getAllEmployees()
+2026-05-27T18:36:15.490+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.getAllEmployees()
+2026-05-27T18:36:15.491+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.e.b.controller.EmployeeController      : GET /api/employees called
+2026-05-27T18:36:15.493+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.e.btthss13.service.EmployeeService     : Fetching all employees from database
+2026-05-27T18:36:15.690+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.e.btthss13.service.EmployeeService     : Total employees found: 0
+2026-05-27T18:36:15.690+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.example.btthss13.aspect.LoggingAspect  : [AOP @AfterReturning] EmployeeService.getAllEmployees() returned: []
+2026-05-27T18:36:15.696+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-2] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] END EmployeeController.getAllEmployees() – executed in 206 ms
+2026-05-27T18:36:51.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.addEmployee()
+2026-05-27T18:36:51.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.addEmployee()
+2026-05-27T18:36:51.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.e.b.controller.EmployeeController      : POST /api/employees called with body: Employee{id=null, fullName='Nguyen Van A', department='Engineering', salary=1.5E7}
+2026-05-27T18:36:51.948+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.e.btthss13.service.EmployeeService     : Adding new employee: Employee{id=null, fullName='Nguyen Van A', department='Engineering', salary=1.5E7}
+2026-05-27T18:36:51.987+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.e.btthss13.service.EmployeeService     : Employee saved with id: 1
+2026-05-27T18:36:51.987+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.example.btthss13.aspect.LoggingAspect  : [AOP @AfterReturning] EmployeeService.addEmployee() returned: Employee{id=1, fullName='Nguyen Van A', department='Engineering', salary=1.5E7}
+2026-05-27T18:36:51.987+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-4] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] END EmployeeController.addEmployee() – executed in 40 ms
+2026-05-27T18:37:03.636+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.getAllEmployees()
+2026-05-27T18:37:03.636+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.getAllEmployees()
+2026-05-27T18:37:03.636+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.e.b.controller.EmployeeController      : GET /api/employees called
+2026-05-27T18:37:03.636+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.e.btthss13.service.EmployeeService     : Fetching all employees from database
+2026-05-27T18:37:03.643+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.e.btthss13.service.EmployeeService     : Total employees found: 1
+2026-05-27T18:37:03.643+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.example.btthss13.aspect.LoggingAspect  : [AOP @AfterReturning] EmployeeService.getAllEmployees() returned: [Employee{id=1, fullName='Nguyen Van A', department='Engineering', salary=1.5E7}]
+2026-05-27T18:37:03.643+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-7] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] END EmployeeController.getAllEmployees() – executed in 7 ms
+2026-05-27T18:37:52.407+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.updateEmployee()
+2026-05-27T18:37:52.408+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.updateEmployee()
+2026-05-27T18:37:52.408+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.e.b.controller.EmployeeController      : PUT /api/employees/1 called
+2026-05-27T18:37:52.408+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.e.btthss13.service.EmployeeService     : Updating employee with id: 1
+2026-05-27T18:37:52.408+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.e.btthss13.service.EmployeeService     : Fetching employee with id: 1
+2026-05-27T18:37:52.432+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.e.btthss13.service.EmployeeService     : Employee updated: Employee{id=1, fullName='Nguyen Van A Updated', department='DevOps', salary=2.0E7}
+2026-05-27T18:37:52.432+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.example.btthss13.aspect.LoggingAspect  : [AOP @AfterReturning] EmployeeService.updateEmployee() returned: Employee{id=1, fullName='Nguyen Van A Updated', department='DevOps', salary=2.0E7}
+2026-05-27T18:37:52.432+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-8] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] END EmployeeController.updateEmployee() – executed in 25 ms
+2026-05-27T18:38:16.697+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.deleteEmployee()
+2026-05-27T18:38:16.697+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.deleteEmployee()
+2026-05-27T18:38:16.697+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.e.b.controller.EmployeeController      : DELETE /api/employees/3 called
+2026-05-27T18:38:16.697+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.e.btthss13.service.EmployeeService     : Deleting employee with id: 3
+2026-05-27T18:38:16.697+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.e.btthss13.service.EmployeeService     : Fetching employee with id: 3
+2026-05-27T18:38:16.700+07:00  WARN 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.e.btthss13.service.EmployeeService     : Employee not found with id: 3
+2026-05-27T18:38:16.701+07:00 ERROR 23868 --- [BtthSS13] [http-nio-8080-exec-9] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] EmployeeController.deleteEmployee() threw exception after 4 ms: Employee not found with id: 3
+2026-05-27T18:38:20.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] START EmployeeController.deleteEmployee()
+2026-05-27T18:38:20.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.example.btthss13.aspect.LoggingAspect  : [AOP @Before] Calling EmployeeController.deleteEmployee()
+2026-05-27T18:38:20.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.e.b.controller.EmployeeController      : DELETE /api/employees/1 called
+2026-05-27T18:38:20.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.e.btthss13.service.EmployeeService     : Deleting employee with id: 1
+2026-05-27T18:38:20.947+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.e.btthss13.service.EmployeeService     : Fetching employee with id: 1
+2026-05-27T18:38:20.962+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.e.btthss13.service.EmployeeService     : Employee with id: 1 deleted successfully
+2026-05-27T18:38:20.964+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.example.btthss13.aspect.LoggingAspect  : [AOP @AfterReturning] EmployeeService.deleteEmployee() returned: void
+2026-05-27T18:38:20.964+07:00  INFO 23868 --- [BtthSS13] [http-nio-8080-exec-10] o.example.btthss13.aspect.LoggingAspect  : [AOP @Around] END EmployeeController.deleteEmployee() – executed in 17 ms
+2026-05-27T18:41:12.751+07:00  INFO 23868 --- [BtthSS13] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T18:41:12.759+07:00  INFO 23868 --- [BtthSS13] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
